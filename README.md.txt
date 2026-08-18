@@ -41,6 +41,10 @@ Instead of building separate React and FastAPI applications, I used Streamlit as
 
 This approach allowed me to focus on the machine learning part while still building a complete working application.
 
+## Note About the Model File
+
+The trained model file (`models/house_price.pkl`) is 231 MB and exceeds GitHub's file size limit. You can re-train the model by running the notebook `notebooks/house_price_model.ipynb`, which will create the model file automatically.
+
 ## How to Run It
 
 ### Step 1: Install what you need
