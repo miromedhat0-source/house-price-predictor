@@ -1,0 +1,32 @@
+{
+  "model_type": "Pipeline",
+  "scikit_learn_version": "1.9.0",
+  "training_date": "2026-08-18 19:48:15",
+  "n_samples": 99968,
+  "n_features": 11,
+  "test_size": 0.2,
+  "random_state": 42,
+  "performance": {
+    "r2_score": 0.9178102974230833,
+    "mae": 1034473.6034195382,
+    "rmse": 4068246.9903499256,
+    "mape": 9.751490526409656
+  },
+  "features_used": {
+    "numeric": [
+      "carpet_area_sqft",
+      "floor_num",
+      "bathroom",
+      "balcony",
+      "car_parking"
+    ],
+    "categorical": [
+      "location_grouped",
+      "Status",
+      "Transaction",
+      "Furnishing",
+      "facing",
+      "Ownership"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+============================================================
+HOUSE PRICE PREDICTION - MODEL EVALUATION SUMMARY
+============================================================
+
+Dataset Information:
+----------------------------------------
+Total samples: 99,968
+Training samples: 79,974
+Test samples: 19,994
+Features used: 11
+
+Model Performance:
+----------------------------------------
+Best Model: Random Forest
+R² Score: 0.9178
+MAE: 1,034,474 rupees
+RMSE: 4,068,247 rupees
+MAPE: 9.75%
+
+Cross-Validation:
+----------------------------------------
+Average R² (5-fold): 0.4723
+Std Deviation: 0.3838
+
+Top Features:
+----------------------------------------
+  1. carpet_area_sqft: 60.01%
+  2. bathroom: 7.81%
+  3. location_grouped_mumbai: 6.71%
+  4. floor_num: 6.63%
+  5. location_grouped_gurgaon: 3.59%
+
+============================================================
