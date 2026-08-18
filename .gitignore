@@ -11,3 +11,4 @@ Thumbs.db
 data/
 *.csv
 *.xlsx
+models/house_price.pkl
